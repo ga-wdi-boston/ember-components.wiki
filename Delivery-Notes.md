@@ -1,6 +1,6 @@
 # Framing
 
-One of the reasons we Ember stole components from polymer & angular.
+One of the reasons we use Ember is that it stole the best elements from other frameworks. Components were stolen from polymer & angular.
 
 Modeling the user interface using components. We've modeled data on the back end, and now we're going to model the interface, and represent the visual hierarchies that happen within apps. 
 
