@@ -1,4 +1,4 @@
-## Framing
+# Framing
 
 One of the reasons we Ember stole components from polymer & angular.
 
@@ -40,4 +40,9 @@ Planning is hugely important when using this framework. Ember can be greatly hel
 
 #### Vocab - shim
 A component shim is a route template that only has a single component in it.
+
+# Code-Alongs / Labs
+I pointed out common ember issues as I went through, and demonstrated some of them. I put a list of common problems and things to try on the board, and this seemed to help people solve their own problems.
+
+
 
